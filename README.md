@@ -88,7 +88,7 @@ npm start
 - **Portfolio**: [mahialjaber.github.io/My-Portfolio_Website/](https://mahialjaber.github.io/My-Portfolio_Website/)
 - **GitHub**: [@mahialjaber](https://github.com/mahialjaber)
 - **Email**: [mahialjaber.dev@gmail.com](mailto:mahialjaber.dev@gmail.com)
-- **X (Twitter)**: [@mahialjaber](https://x.com/mahialjaber)
+- **X (Twitter)**: [@mahialjaber](https://x.com/mahialjaver)
 - **Discord**: `mahialjaber`
 
 ---
