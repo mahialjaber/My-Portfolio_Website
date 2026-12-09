@@ -13,7 +13,7 @@
 
 ## 🧭 Overview
 
-This repository hosts the personal portfolio of **Mahi Al Jaber** — a Security Analyst and Detection Engineer. Rather than displaying generic course completions, every project presented here links directly to reproducible laboratory environments, raw telemetry evidence, ATT&CK-mapped adversary emulation, and custom detection queries.
+This repository hosts the personal portfolio of **Mahi Al Jaber** — a Security Analyst and Detection Engineering candidate, currently seeking an internship. Rather than displaying generic course completions, every project presented here links directly to reproducible laboratory environments, raw telemetry evidence, ATT&CK-mapped adversary emulation, and custom detection queries.
 
 Hosted live on GitHub Pages: **[mahialjaber.github.io/My-Portfolio_Website/](https://mahialjaber.github.io/My-Portfolio_Website/)**
 
