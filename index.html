@@ -324,7 +324,7 @@
             <div class="cord-bead-cap"></div>
           </div>
           <div id="pull-cue" class="pull-cue"></div>
-          <span id="cord-tooltip" class="cord-tooltip">Pull cord for Lights</span>
+          <span id="cord-tooltip" class="cord-tooltip">Pull cord for lights</span>
         </div>
       </div>
 
@@ -373,12 +373,6 @@
       </div>
 
       <div style="display: grid; gap: 26px">
-        <sc-if value="{{ showPortrait }}" hint-placeholder-val="{{ true }}">
-          <figure class="blueprint duotone" style="margin: 0; aspect-ratio: 4/5; background: var(--color-surface)">
-            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-            <img src="assets/portrait.jpg" alt="Mahi Al Jaber" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 16%; filter: grayscale(1) contrast(1.06)">
-          </figure>
-        </sc-if>
         <div class="blueprint" style="padding: 20px 18px">
           <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
           <div style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 14px">Spec sheet</div>
@@ -503,7 +497,7 @@
         <h2 style="font-size: clamp(28px, 4.4vw, 46px); margin: 0; letter-spacing: -.02em; text-transform: uppercase; color: #f2f2f3">Project phase</h2>
         <span style="flex: 1; height: 1px; background: color-mix(in srgb, #f2f2f3 22%, transparent)"></span>
       </div>
-      <p data-reveal="" style="max-width: 64ch; margin: 0 0 44px; line-height: 1.65; color: color-mix(in srgb, #f2f2f3 78%, transparent)">How every project on this page gets built — the same loop a mature detection engineering &amp; security operations team runs to make sure a detection fires before an attacker finds the gap first.</p>
+      <p data-reveal="" style="max-width: 64ch; margin: 0 0 44px; line-height: 1.65; color: color-mix(in srgb, #f2f2f3 78%, transparent)">How every project on this page gets built — the same loop a mature detection engineering &amp; security operations team runs to make sure a detection fires before an attacker finds the gap.</p>
       <div data-reveal="" class="phase-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: color-mix(in srgb, #f2f2f3 20%, transparent)">
         <sc-for list="{{ phases }}" as="ph" hint-placeholder-count="4">
           <div style="background: var(--color-accent-900); padding: 28px 22px; display: flex; flex-direction: column; gap: 14px">
@@ -784,7 +778,7 @@
 </div>
 
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#7a6a8f&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#7f62a6&quot;,&quot;#6a4f96&quot;,&quot;#8f5f8f&quot;,&quot;#5980a6&quot;],&quot;section&quot;:&quot;Theme&quot;},&quot;defaultTheme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;system&quot;,&quot;options&quot;:[&quot;system&quot;,&quot;light&quot;,&quot;dark&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;portrait&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;outdoor&quot;,&quot;options&quot;:[&quot;outdoor&quot;,&quot;none&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;apiEndpoint&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://formsubmit.co/ajax/363ea30418f3f63941c8b6e43f39c501&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#7a6a8f&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#7f62a6&quot;,&quot;#6a4f96&quot;,&quot;#8f5f8f&quot;,&quot;#5980a6&quot;],&quot;section&quot;:&quot;Theme&quot;},&quot;defaultTheme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;system&quot;,&quot;options&quot;:[&quot;system&quot;,&quot;light&quot;,&quot;dark&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;apiEndpoint&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://formsubmit.co/ajax/363ea30418f3f63941c8b6e43f39c501&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contact&quot;}}">
 const ROT = [
   "Alert Triage · Threat Investigation · Containment",
   "Sysmon · Active Directory · PCAP & Phishing DFIR",
@@ -822,7 +816,7 @@ const PROJECTS = [
       { t: "Realistic background noise", d: "Attacks are buried inside normal-looking traffic, just like production, so you have to actually hunt for them." },
       { t: "SIEM-agnostic", d: "Text and JSONL formats that load into Splunk, Elastic, Sentinel — or nothing more than a shell." },
       { t: "Hunting playbook", d: "Six worked hunts with queries in two SIEM languages plus CLI equivalents, and guidance on tuning thresholds down from noise." },
-      { t: "Community adopted (100+ ⭐)", d: "MIT licensed for educational and commercial use — built so the next analyst or detection engineer who needs practice telemetry can just clone it." },
+      { t: "Community-adopted (100+ ⭐)", d: "MIT licensed for educational and commercial use — built so the next analyst or detection engineer who needs practice telemetry can just clone it." },
     ],
     attack: null,
     codeLabel: "From the hunting playbook",
@@ -1456,7 +1450,6 @@ class Component extends DCLogic {
       menuOpen: s.menuOpen,
       toggleMenu: () => this.setState((x) => ({ menuOpen: !x.menuOpen })),
       closeMenu: () => this.setState({ menuOpen: false }),
-      showPortrait: (this.props.portrait ?? "outdoor") !== "none",
       themeLabel: s.theme === "dark" ? "Light" : "Dark",
       toggleTheme: () => this.toggleTheme(),
 
